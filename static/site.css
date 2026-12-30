@@ -752,3 +752,15 @@ dialog button {
     padding: 12px 9px;
   }
 }
+.logo.original {width:154px;overflow:hidden;border-radius:3px;background:white;flex-shrink:0}
+.original img {height:67px;object-fit:cover;object-position:50% 49%}
+.tank {max-width:400px;margin:auto}
+.tank img {aspect-ratio:1/2;object-position:right}
+.tank img+img {object-position:left}
+.gallery:not(.about){grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr));align-items:start}
+.gallery:not(.about) img {aspect-ratio:auto;max-height:75vh;object-fit:contain}
+.gallery button {cursor:zoom-in}
+.gallery.about img {aspect-ratio:4/5;object-position:center top}
+.gallery.about button:first-child img {object-position:50% 50%;object-fit:contain}
+footer {padding-bottom:76px}
+@media(max-width:960px){.logo.original{width:116px}.original img{height:51px}}
